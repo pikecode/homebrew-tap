@@ -1,6 +1,6 @@
 cask "lumishot" do
-  version "1.5.0"
-  sha256 "8bb112bcd0d919d778c974ffbca5ff9853739c493dd950e01a6ea3e7444a7a8d"
+  version "1.5.2"
+  sha256 "9c18efca3bea5659c83c80a2aff207d09a325568ebb1300358678291bce83a23"
 
   url "https://github.com/pikecode/LumiShot/releases/download/v#{version}/LumiShot-#{version}-universal.dmg"
   name "LumiShot"
