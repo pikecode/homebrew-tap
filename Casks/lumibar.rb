@@ -1,6 +1,6 @@
 cask "lumibar" do
-  version "1.0.0"
-  sha256 "e1a90117c2c0c3ae914b0e203e15e6d7bb85338730971023ab2b21c7be7ad0fe"
+  version "1.1.0"
+  sha256 "95ba41da5c068a7b0ddfbf4be09333d7bfa766a153b1789286704d9ed6b2e672"
 
   url "https://github.com/pikecode/LumiBar/releases/download/v#{version}/LumiBar-#{version}-universal.dmg"
   name "LumiBar"
