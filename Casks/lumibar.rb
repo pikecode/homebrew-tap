@@ -7,6 +7,11 @@ cask "lumibar" do
   desc "Native macOS menu bar icon manager and notch-adaptive floating bar"
   homepage "https://github.com/pikecode/LumiBar"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on macos: :sonoma
 
   app "LumiBar.app"
@@ -14,4 +19,9 @@ cask "lumibar" do
   zap trash: [
     "~/Library/Preferences/com.pikecode.LumiBar.plist",
   ]
+
+  caveats <<~EOS
+    If macOS Gatekeeper blocks the app (ad-hoc signed), install with:
+      brew install --cask --no-quarantine pikecode/tap/lumibar
+  EOS
 end
