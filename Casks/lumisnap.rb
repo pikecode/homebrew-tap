@@ -1,6 +1,6 @@
 cask "lumisnap" do
-  version "1.0.0"
-  sha256 "eee20b4b189aad97a4ceed3b4065988c9d1e73625d4b687ae222e4da1bef1bb4"
+  version "1.0.1"
+  sha256 "9143faee260fb52e3f6a66ca086c7a6db94410e3675a614fdbe9b37f330065e6"
 
   url "https://github.com/pikecode/LumiSnap/releases/download/v#{version}/LumiSnap-#{version}-universal.dmg"
   name "LumiSnap"
